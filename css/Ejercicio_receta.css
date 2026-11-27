@@ -1,0 +1,37 @@
+h1 { 
+
+     background-color: rgb(70, 87, 243); 
+
+} 
+
+h2 { 
+
+     background-color: rgb(238, 79, 79); 
+
+     color: rgba(158, 145, 145, 0.4); 
+
+} 
+
+p { 
+
+     font-family: Verdana, Helvetica, sans-serif;
+
+     font-size: 1.15em; 
+
+     font-weight: bold; text-align: center; 
+
+} 
+
+ul { 
+
+     font-style: italic; 
+
+     text-shadow: 2px 2px 2px rgb(41, 34, 34); 
+
+} 
+
+ol {
+
+     text-shadow: 2px 2px 5px darkblue; 
+
+}
