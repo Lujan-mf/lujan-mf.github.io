@@ -51,6 +51,12 @@
    background-color: #c999e5; 
    border-radius: 10px; 
    margin-inline-end: 20px;
+
+
+   background-image: url("../img/dog.png");
+   background-position: left;
+   background-repeat: repeat;
+
 }
 
 .clase1{
@@ -103,4 +109,7 @@
    font-weight: bold;
    color: darkblue;
 }
+
+
+
 
