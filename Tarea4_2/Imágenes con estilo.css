@@ -2,7 +2,7 @@
     width: 200px;
     height: 200px;
     margin: 20px;
-    background-image:url('../img/imagen4_2.jpg');
+    background-image:url('../media/imagen4_2.jpg');
     background-size: 50px 50px;
     background-position: center;
     background-repeat: no-repeat;
@@ -12,7 +12,7 @@
     width: 200px;
     height: 200px;
     margin: 20px;
-    background-image:url('../img/imagen4_2.jpg');
+    background-image:url('../media/imagen4_2.jpg');
     background-size: 50px 50px;
     background-position: bottom;
     background-repeat: repeat-x;
@@ -25,7 +25,7 @@
     height: 200px;
     margin: 20px;
     border: 3px solid #2ecc71;
-    background-image: url('../img/imagen4_2.jpg');
+    background-image: url('../media/imagen4_2.jpg');
     background-size: 50px 50px; 
     background-position: right; 
     background-repeat: repeat-y; 
