@@ -1,0 +1,36 @@
+.tabla {
+    width: 50%;
+    margin: 0 auto;
+    border: 1px solid #000;
+    border-spacing: 2px;
+}
+
+.tabla td {
+    border: 1px solid #000;
+    padding: 10px;
+}
+
+.tabla1 {
+    width: 50%;
+    margin: 0 auto;
+    border: 1px solid #38df0e;
+    border-spacing: 2px;
+}
+
+.tabla1 td {
+    border: 1px solid #e777cf;
+    padding: 10px;
+}
+
+.tabla2 {
+    width: 50%;
+    margin: 0 auto;
+    border: 1px solid #0e12df;
+    border-spacing: 2px;
+}
+
+.tabla2 td {
+    border: 1px solid #ac4242;
+    padding: 10px;
+}
+
